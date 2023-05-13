@@ -1,4 +1,4 @@
-## Style
+# Style
 
 ### 1. styled-components
 
@@ -22,7 +22,9 @@ styled-components 적용하여 스타일링 한다.
 
 - 모든 컴포넌트의 이름에는 기능을 암시하는 단어를 추가
 
-## Commit Convention
+---
+
+# Commit Convention
 
 ### 1. Commit 메시지 구조
 
