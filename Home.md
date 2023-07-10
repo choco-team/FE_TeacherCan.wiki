@@ -1,1 +1,1 @@
-Welcome to the FE_TeacherCan wiki!
+- [Convention](https://github.com/choco-team/FE_TeacherCan/wiki/Convention)
