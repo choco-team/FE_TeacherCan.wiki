@@ -31,7 +31,9 @@ styled-components 적용하여 스타일링한다.
 
 ### `rem` + `px` 계산하기
 
-예) 텍스트가 포함된 컴포넌트의 height를 계산하는 방법: line-height(`rem`) + 위아래 padding(`px`) + 위아래 border(`px`): `calc(rem + px)`
+예) 텍스트가 포함된 컴포넌트의 height를 계산하는 방법
+
+→ line-height(`rem`) + 위아래 padding(`px`) + 위아래 border(`px`): `calc(rem + px)`
 
 > ⚠️ 주의: `font-size`가 `1rem`이라고 해서 해당 텍스트의 높이가 `1rem`인 것은 아닙니다. `line-height`가 적용된 높이가 해당 텍스트의 높이가 됩니다. (나는 `line-height` 설정 안 했는데? 그렇다면 어디 상위 CSS에서 상속받아서 적용되고 있을 겁니다.) 따라서 폰트 사이즈를 고려해서 높이를 설정하고 싶다면 `line-height: 1rem;`으로 설정해준다면 이 텍스트가 가지는 높이가 `1rem`이라는 것을 보장할 수 있습니다.
 
